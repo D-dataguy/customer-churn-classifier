@@ -1,0 +1,55 @@
+{
+  "feature_names": [
+    "tenure",
+    "monthly_charges",
+    "total_charges",
+    "contract",
+    "internet_service",
+    "tech_support",
+    "online_security",
+    "senior_citizen",
+    "dependents",
+    "paperless_billing",
+    "num_services"
+  ],
+  "metrics": {
+    "auc": 0.7264,
+    "accuracy": 0.725,
+    "precision_churn": 0.5147,
+    "recall_churn": 0.3125,
+    "f1_churn": 0.3889
+  },
+  "confusion_matrix": [
+    [
+      765,
+      99
+    ],
+    [
+      231,
+      105
+    ]
+  ],
+  "feature_importances": {
+    "tenure": 0.09471922367811203,
+    "monthly_charges": 0.05429022014141083,
+    "total_charges": 0.04211270064115524,
+    "contract": 0.40820950269699097,
+    "internet_service": 0.0770893543958664,
+    "tech_support": 0.05636749789118767,
+    "online_security": 0.07154678553342819,
+    "senior_citizen": 0.05855388194322586,
+    "dependents": 0.04023411497473717,
+    "paperless_billing": 0.0371633917093277,
+    "num_services": 0.05971328914165497
+  },
+  "contract_classes": [
+    "Month-to-month",
+    "One year",
+    "Two year"
+  ],
+  "internet_classes": [
+    "DSL",
+    "Fiber optic",
+    "No"
+  ]
+}
